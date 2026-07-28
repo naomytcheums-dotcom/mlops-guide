@@ -1,0 +1,65 @@
+site_name: The Practical MLOps Guide
+site_description: A hands-on MLOps guide — concepts, tools, real-world cases, best practices, and runnable code. From notebook to production.
+site_author: MLOps Guide Contributors
+repo_url: https://github.com/YOUR_USERNAME/mlops-guide
+repo_name: mlops-guide
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Concepts:
+      - What is MLOps: concepts/what-is-mlops.md
+      - The Model Lifecycle: concepts/model-lifecycle.md
+      - CI/CD/CT Explained: concepts/ci-cd-ct.md
+      - Model & Data Drift: concepts/drift.md
+  - Tools:
+      - Tool Landscape: tools/landscape.md
+      - Experiment Tracking Compared: tools/experiment-tracking.md
+      - Orchestration Compared: tools/orchestration.md
+  - Case Studies:
+      - "Case Study: Churn Prediction in Production": cases/churn-prediction.md
+  - Best Practices:
+      - Best Practices Checklist: practices/checklist.md
+      - Common Anti-Patterns: practices/anti-patterns.md
+  - MLOps Maturity Model: practices/maturity-model.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - tables
+  - toc:
+      permalink: true
